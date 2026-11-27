@@ -1,0 +1,18 @@
+# Secrets
+config.local.php
+.env
+
+# Runtime data (your live projects/messages live on the server, not in Git)
+data/*
+!data/.htaccess
+!data/.gitkeep
+uploads/projects/*
+uploads/site/*
+!uploads/projects/.gitkeep
+!uploads/site/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
